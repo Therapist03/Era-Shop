@@ -1,0 +1,5 @@
+{
+  "name": "ERA shop",
+  "description": "An online shop for selling ERA hoodies with Stripe payment integration.",
+  "requestFramePermissions": []
+}
